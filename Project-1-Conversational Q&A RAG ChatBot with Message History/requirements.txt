@@ -1,0 +1,16 @@
+langchain==0.2.16
+langchain-core==0.2.38
+python-dotenv
+ipykernel
+langchain-community==0.2.16
+langchain-openai==0.1.23
+langchain-huggingface
+chromadb
+faiss-cpu
+wikipedia
+youtube-transcript-api
+langchain-groq
+fastapi
+langserve
+langchain-chroma==0.1.4
+beautifulsoup4
